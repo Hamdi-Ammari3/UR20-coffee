@@ -28,7 +28,7 @@ export default function Home() {
           <div className="hero-grid">
             <div>
               <p className="hero-subtitle">
-                Tunisie · Depuis 2026
+                Tunisie · Depuis 2025
               </p>
 
               <h1 className="hero-title">

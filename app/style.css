@@ -100,14 +100,13 @@ body {
 }
 
 /* HERO */
-
-/* HERO */
 .hero-section {
   position: relative;
-  min-height: 92vh;
+  min-height: 60vh;
   display: flex;
   align-items: center;
   overflow: hidden;
+  margin-top: 20px;
 }
 
 .hero-image {
@@ -133,7 +132,8 @@ body {
   width: 100%;
   max-width: 1280px;
   margin: auto;
-  padding: 80px 24px;
+  padding: 24px;
+  margin: 0px;
 }
 
 /* GRID (this is the missing part) */
@@ -154,7 +154,7 @@ body {
 }
 
 .hero-title {
-  font-size: 48px;
+  font-size: 40px;
   font-weight: bold;
   line-height: 1.1;
 }
@@ -224,7 +224,8 @@ body {
 }
 /* VALEURS SECTION */
 .values-section {
-  padding: 96px 0; /* py-24 */
+  padding: 0;
+  margin-top: 50px;
 }
 
 .values-container {
@@ -278,7 +279,8 @@ body {
 
 /* HISTOIRE SECTION */
 .history-section {
-  padding: 96px 0; /* py-24 */
+  padding: 0;
+  margin-top: 50px;
 }
 
 .history-container {
@@ -346,7 +348,8 @@ body {
 }
 /* CTA SECTION */
 .cta-section {
-  padding: 96px 0; /* py-24 */
+  padding: 0;
+  margin-top: 50px;
 }
 
 .cta-container {
@@ -962,6 +965,10 @@ body {
     .nav-mobile {
         display: none;
     }
+    .hero-section {
+      min-height: 92vh;
+      margin-top: 0px;
+    }
     .hero-container {
         padding: 80px 96px;
     }
@@ -971,14 +978,27 @@ body {
     .hero-title {
         font-size: 72px;
     }
+    /* VALEURS SECTION */
+    .values-section {
+      padding: 96px 0;
+      margin-top: 0px;
+    }
     .values-grid {
         grid-template-columns: repeat(3, 1fr);
+    }
+    .history-section {
+      padding: 96px 0;
+      margin-top: 0px;
     }
     .history-grid {
         grid-template-columns: repeat(2, 1fr);
     }
     .history-title {
         font-size: 48px; /* md:text-5xl */
+    }
+    .cta-section {
+      padding: 96px 0; 
+      margin-top: 0px;
     }
     .cta-box {
         padding: 80px; /* md:p-20 */
